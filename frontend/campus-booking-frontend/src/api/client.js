@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 // Base URL of the Django API (see .env.example to change it)
-export const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8003/api'
+export const API_URL = import.meta.env.VITE_API_URL || '/api'
 
 // Keys used to store the login in the browser's localStorage
 export const TOKEN_KEY = 'crb_token'
